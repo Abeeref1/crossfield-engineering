@@ -47,6 +47,4 @@ Hosted on GitHub Pages from the `main` branch with the custom domain `crossfield
 
 Crossfield Engineering Services provides PMO leadership, PMC and facilities management consultancy, with experience across healthcare, education and infrastructure in the UK, UAE and Qatar, supporting clients in Saudi Arabia and the wider GCC.
 
-Sector capabilities: https://crossfield-engineering.com/healthcare-education-infrastructure-pmo-fm-consultancy.html
-
 PMO leadership, FM consultancy, FM managing-agent services, output-based FM contracts, asset information, operational readiness and energy-management advisory.
