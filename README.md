@@ -4,7 +4,7 @@ Official website repository for **Crossfield Engineering**, a UK-based engineeri
 
 **Website:** https://crossfield-engineering.com/
 
-Crossfield supports clients across the **United Kingdom, Saudi Arabia, United Arab Emirates and GCC**.
+Crossfield supports clients across the **United Kingdom, Saudi Arabia, United Arab Emirates, Qatar and GCC**.
 
 ## Services
 
@@ -42,3 +42,11 @@ Official record: https://find-and-update.company-information.service.gov.uk/comp
 ## Hosting
 
 Hosted on GitHub Pages from the `main` branch with the custom domain `crossfield-engineering.com`.
+
+## Healthcare, education and infrastructure
+
+Crossfield Engineering Services provides PMO leadership, PMC and facilities management consultancy, with experience across healthcare, education and infrastructure in the UK, UAE and Qatar, supporting clients in Saudi Arabia and the wider GCC.
+
+Sector capabilities: https://crossfield-engineering.com/healthcare-education-infrastructure-pmo-fm-consultancy.html
+
+PMO leadership, FM consultancy, FM managing-agent services, output-based FM contracts, asset information, operational readiness and energy-management advisory.

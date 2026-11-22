@@ -32,6 +32,7 @@ Official company record: https://find-and-update.company-information.service.gov
 - United Kingdom
 - Saudi Arabia
 - United Arab Emirates
+- Qatar
 - GCC
 
 ## Priority service pages
@@ -56,3 +57,11 @@ Official company record: https://find-and-update.company-information.service.gov
 Crossfield Engineering is a senior-led independent consultancy. It supports owners, developers, operators and contractors that need stronger governance, project controls, construction delivery, commercial and procurement integration, facilities and asset-management performance, restructuring, AI-enabled operating workflows and digital transformation.
 
 References to Saudi Vision 2030, PIF, NEOM, Qiddiya, Diriyah or other projects and institutions describe market context only and do not imply appointment, partnership or endorsement unless explicitly stated.
+
+## Healthcare, education and infrastructure
+
+Crossfield Engineering Services provides PMO leadership, PMC and facilities management consultancy, with experience across healthcare, education and infrastructure in the UK, UAE and Qatar, supporting clients in Saudi Arabia and the wider GCC.
+
+Sector capabilities: https://crossfield-engineering.com/healthcare-education-infrastructure-pmo-fm-consultancy.html
+
+PMO leadership, FM consultancy, FM managing-agent services, output-based FM contracts, asset information, operational readiness and energy-management advisory.
